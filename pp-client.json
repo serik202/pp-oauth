@@ -1,0 +1,12 @@
+{
+  "client_id": "https://serik202.github.io/pp-oauth/pp-client.json",
+  "client_name": "Poisk Pravdi",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/oauth/callback",
+    "http://localhost:8765/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "ksupoint:read"
+}
